@@ -1,4 +1,5 @@
 # Document-Based RAG Chatbot
+URL: https://rag-based-chatbot-djqpu63a4s2gkwmgvzesrx.streamlit.app/
 
 A simple, lightweight, framework-free Retrieval-Augmented Generation (RAG) Chatbot built with **Python**, **OpenAI API**, **ChromaDB**, **PyMuPDF**, and **Streamlit**.
 
